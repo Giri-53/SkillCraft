@@ -1,0 +1,119 @@
+Below are the three examples of AI prompts with vague and improved versions and their outputs:
+
+Prompt 1: Vague Version
+
+Prompt:
+“Tell me about AI.”
+
+LLM Output (likely):
+Artificial intelligence (AI) is a branch of computer science that focuses on creating machines that can perform tasks that normally require human intelligence. It includes areas like machine learning, natural language processing, robotics, and computer vision. AI is used in many industries today, such as healthcare, finance, transportation, and entertainment.
+
+----------------------------------------------------------------------------------
+
+Prompt 1: Improved Version
+
+Prompt:
+“Explain what artificial intelligence is in 4 bullet points, including one real-world example from healthcare. Write in simple language for a beginner.”
+
+LLM Output (likely):
+
+Artificial Intelligence (AI) means teaching computers to “think” or solve problems like humans.
+
+It uses techniques like machine learning, where computers learn from examples instead of being given exact rules.
+
+AI is behind tools like chatbots, language translators, and self-driving cars.
+
+Healthcare example: AI helps doctors by analyzing X-rays to spot diseases faster and more accurately.
+
+
+🔎 Why the second output is better:
+
+Clear structure: Bullets instead of a long paragraph.
+
+Audience-aware: Beginner-friendly language, no jargon overload.
+
+Specific focus: Includes a healthcare example as requested.
+-----------------------------------------------------------------------
+------------------------------------------------------------------------
+Prompt 2: Story (Vague Version)
+Prompt:
+“Write a story.”
+
+LLM Output (likely):
+Once upon a time, there was a small village near a forest. The people were happy and lived peacefully. One day, a stranger came to the village and caused trouble. Eventually, the villagers worked together to solve the problem and they lived happily ever after.
+------------------------------------------------------------------------------
+
+Improved Version
+Prompt:
+“Write a 200-word short story in the style of a fairy tale where a fox teaches a lesson about honesty to a young prince. Use simple, imaginative language.”
+
+LLM Output (likely):
+Once upon a time, a young prince wandered into the forest, carrying a bag of gold he had taken without asking. A clever fox appeared, his fur bright as autumn leaves.
+
+“Where are you going with that treasure?” asked the fox.
+
+“It’s mine,” said the prince, though his eyes darted nervously.
+
+The fox shook his head. “A lie weighs heavier than a stone. Let me show you.” He led the prince to a stream. When the prince tried to drink, the bag of gold pulled him into the water.
+
+The fox leapt in, dragged him out, and whispered, “See how dishonesty drags you down? Only truth can set you free.”
+
+Ashamed, the prince returned the gold. From then on, he ruled with honesty, and the fox watched proudly from the shadows.
+
+Moral: honesty lifts a ruler higher than any crown.
+
+---
+
+🔎 Why it’s better:
+
+Clear theme (honesty) and characters (fox + prince).
+
+Defined style (fairy tale) and length (~200 words).
+
+Feels imaginative and purposeful, unlike the generic vague story.
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+Prompt 3: Summary
+
+Vague Version
+Prompt:
+“Summarize this article.”
+
+LLM Output (likely):
+This article talks about climate change. It explains what it is, what causes it, and some effects. It also mentions possible solutions and actions people can take.
+
+---------------------------------------------------------------------------------------------------------------
+
+Improved Version
+Prompt:
+“Summarize this article in 5 bullet points, highlighting only the main arguments and key data. Avoid minor details or quotes.”
+
+LLM Output (likely):
+
+Climate change is caused mainly by greenhouse gases from burning fossil fuels.
+
+Global temperatures have risen by 1.2°C since the late 19th century.
+
+Effects include stronger storms, melting ice caps, and rising sea levels.
+
+Solutions include renewable energy, energy efficiency, and international agreements.
+
+Immediate action is needed to prevent the most severe impacts.
+
+---------------------------------------------------------------------------------
+
+🔎 Why it’s better:
+
+Clear format (5 bullets).
+
+Focuses on key arguments + data.
+
+Cuts out filler details → makes the summary practical and usable.
+
+===============================================================================
+
+✨ Takeaway across all 3 cases:
+
+Vague prompts → broad, generic, sometimes shallow results.
+
+Improved prompts → structured, audience-specific, purposeful outputs.
